@@ -1,1 +1,1 @@
-### [SIMPLE_CRUD PACKAGE]()
+### [SIMPLE_CRUD PACKAGE DOCUMENTTATION](https://github.com/Lindokuhle-git/simple_crud/wiki/Simple-CRUD-Package-Documentation)
