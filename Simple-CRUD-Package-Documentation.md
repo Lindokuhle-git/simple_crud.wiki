@@ -2,7 +2,7 @@
 ***
 
 
-### The simple_crud package provides a set of utility functions to simplify working with SQLite databases by offering basic CRUD (Create, Read, Update, Delete) operations. This package aims to abstract away the complexities of writing SQL statements, allowing developers to manipulate data without directly writing SQL queries.
+**The simple_crud package provides a set of utility functions to simplify working with SQLite databases by offering basic CRUD (Create, Read, Update, Delete) operations. This package aims to abstract away the complexities of writing SQL statements, allowing developers to manipulate data without directly writing SQL queries.**
 
 ### Installation
 
