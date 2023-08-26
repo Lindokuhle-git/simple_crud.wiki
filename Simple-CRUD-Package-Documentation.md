@@ -43,6 +43,11 @@ To update records in a table based on a given condition, use the update_table fu
 
 ***
 
+**Deleting data from table**
+
+You can delete records from a table using the delete_table function. Provide the table name to define the condition for deletion:
+
+<img width="484" alt="image" src="https://github.com/Lindokuhle-git/simple_crud/assets/80815469/608e2570-54f7-4378-806d-a99bae713f32">
 
 ### Contributing
 
