@@ -49,6 +49,9 @@ You can delete records from a table using the delete_table function. Provide the
 
 <img width="484" alt="image" src="https://github.com/Lindokuhle-git/simple_crud/assets/80815469/608e2570-54f7-4378-806d-a99bae713f32">
 
+***
+
+
 ### Contributing
 
 Contributions are not allowed as of current.
