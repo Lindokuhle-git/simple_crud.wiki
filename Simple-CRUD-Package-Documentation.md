@@ -54,4 +54,4 @@ The simple_crud package is distributed under the MIT License. See the [LICENSE](
 
 ### Contact
 
-For any questions or feedback, you can contact ua at [support@simple-crud-package.com](lindokuhlerajuili@gmail.com).
+For any questions or feedback, you can contact us at [support@simple-crud-package.com](lindokuhlerajuili@gmail.com).
